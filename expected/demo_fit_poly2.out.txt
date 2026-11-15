@@ -1,0 +1,14 @@
+多项式拟合：11 个点，2 阶
+系数(高次->低次) = [-0.000134033 0.032042 1.49431]
+R^2 = 0.999822    RMSE = 0.0102398    max|残差| = 0.0201399
+图已导出: fit_poly2.png (17189 bytes)
+[CHECK] R^2 = 0.9998 >= 0.95 PASS
+[CHECK] max|残差| = 0.0201 <= 3*RMSE = 0.0307 PASS
+[CHECK] 系数个数 = 3 PASS
+[CHECK] 3/3 PASS
+[KV] r2_poly2=0.999822
+[KV] rmse_poly2=0.0102398
+[KV] npts_poly2=11
+[KV] coef_poly2_1=-0.000134033
+[KV] coef_poly2_2=0.032042
+[KV] coef_poly2_3=1.49431

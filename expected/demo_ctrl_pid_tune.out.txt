@@ -1,0 +1,27 @@
+被控对象 G(s) = 1 / [1 6 11 6]，直流增益 0.166667
+控制器       Kp       Ki       Kd    超调% 调节时间s 上升时间s 稳态误差%
+P             2        0        0      0.918      2.996        1.835     75.000
+PI            2      1.5        0      0.044     13.998        7.441      0.144
+PID          10        8        4      5.132      4.661        1.320      0.000
+图已导出: ctrl_pid_tune.png (19437 bytes)
+[CHECK] 三档均在 25.0 s 内收敛 PASS
+[CHECK] P 稳态误差 75.000% > 0.5% PASS  (有限增益消不掉余差, 符合预期)
+[CHECK] PI/PID 稳态误差 0.1437% / 1.907e-08% < 0.5% PASS  (积分作用消除余差)
+[CHECK] PID 调节时间 4.661 s < PI 13.998 s PASS  (微分项加快响应)
+[CHECK] 4/4 PASS
+口径: 调节时间取 2% 误差带, 上升时间取 10%->90%, 稳态值取末 10% 段均值
+[KV] kp_p=2
+[KV] kp_pi=2
+[KV] ki_pi=1.5
+[KV] kp_pid=10
+[KV] ki_pid=8
+[KV] kd_pid=4
+[KV] overshoot_p=0.918449
+[KV] overshoot_pi=0.0444314
+[KV] overshoot_pid=5.13248
+[KV] ts_p=2.9956
+[KV] ts_pi=13.9978
+[KV] ts_pid=4.66093
+[KV] ess_p=75
+[KV] ess_pi=0.14375
+[KV] ess_pid=1.90662e-08

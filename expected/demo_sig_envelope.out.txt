@@ -1,0 +1,18 @@
+序列: 200 点 @ 2000 Hz（0.1 s），分辨率 10 Hz
+带通: [200 900] Hz 四阶 Butterworth + 零相位；包络由 FFT 法解析信号得到
+包络谱主峰 = 100 Hz（第 11 个 bin）
+目标特征频率 100 Hz 处幅值 0.282，背景中位数 0.01448，突出度 19.48 倍
+与主峰相差 0 Hz（= 0.00 个分辨率单元）
+检出谐波 4 个（含基频）
+图已导出: sig_envelope_time.png (24694 bytes)
+图已导出: sig_envelope_spec.png (22752 bytes)
+[CHECK] 序列覆盖 10.0 个冲击周期（>= 3）PASS（重复频率可信）
+[CHECK] 主峰 100 Hz 与目标 100 Hz 相差 <= 2 个分辨率单元 PASS
+[CHECK] 特征频率处突出度 19.48 倍 >= 3 PASS（周期性冲击成立）
+[CHECK] 带通上限 900 Hz 覆盖 3 倍特征频率 PASS（冲击能量进得来）
+[CHECK] 4/4 PASS
+[KV] f_peak=100
+[KV] f_target=100
+[KV] peak_ratio=19.4828
+[KV] n_harm=4
+[KV] df_hz=10

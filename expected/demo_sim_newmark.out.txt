@@ -1,0 +1,19 @@
+结构参数: m = 1000 kg, k = 1.6e+06 N/m, zeta = 0.05 -> c = 4000 N·s/m
+固有特性: wn = 40 rad/s, fn = 6.366 Hz, Tn = 0.1571 s
+激励: step，幅值 8000 N，时长 6 s（38.20 个固有周期）
+静位移 F/k = 0.005 m
+峰值位移 = 0.00927147 m @ t = 0.078 s，峰值加速度 = 8 m/s^2（0.82 g）
+末段 10%：均值 0.005 m，峰峰值 1.816e-07 m
+动力放大系数 DAF = 1.8543（理论 1 + exp(-pi*zeta/sqrt(1-zeta^2)) = 1.8545）
+图已导出: sim_newmark_disp.png (19509 bytes)
+图已导出: sim_newmark_acc.png (17599 bytes)
+[CHECK] dt = 0.002 s <= Tn/20 = 0.007854 s PASS（采样足以刻画一个周期）
+[CHECK] 稳态位移 0.005 m 与静力解 F/k 相差 0.000% <= 2% PASS
+[CHECK] 时长 6 s >= 5/(zeta*wn) = 2.5 s PASS（瞬态已衰减完）
+[CHECK] 3/3 PASS
+[KV] x_max=0.00927147
+[KV] x_static=0.005
+[KV] a_max=8
+[KV] wn_rad_s=40
+[KV] zeta=0.05
+[KV] t_end=5.998

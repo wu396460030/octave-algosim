@@ -1,3 +1,14 @@
-# 运行产物不入库(figures/ 下的效果图除外)
-demos/*.png
-*.html
+# 运行产物不入库；figures/ 与 paper/ 下的效果图是实跑输出，需要入库
+*.png
+!figures/*.png
+!paper/*.png
+
+# 示例跑完后在当前目录导出的图
+/*.png
+/examples/*.png
+
+# 临时输出
+my_out.txt
+scratch/
+__pycache__/
+*.pyc

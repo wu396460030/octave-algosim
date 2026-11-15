@@ -1,0 +1,17 @@
+序列: 200 点，采样率 200 Hz，分辨率 1 Hz
+滤波器: Butterworth 4 阶低通，截止 20 Hz，零相位（filtfilt 等效，幅频为 |H|^2）
+通带: 8 Hz 幅值 0.9949 -> 0.9964（+0.01 dB）
+阻带: 40 Hz 幅值 0.7874 -> 0.008673（衰减 39.16 dB）
+高频噪声: 0.01344 -> 0.004324（压低 9.85 dB）
+注意: 零相位滤波的幅频是单遍的平方，-3dB 点会前移到约 16 Hz
+图已导出: sig_filter_spec.png (22872 bytes)
+图已导出: sig_filter_wave.png (20470 bytes)
+[CHECK] 截止 20 Hz >= 1.5 倍信号频率 8 Hz PASS（过渡带不切有用信号）
+[CHECK] 通带损失 0.01 dB（绝对值 <= 1）PASS
+[CHECK] 阻带衰减 39.16 dB >= 20 PASS（干扰被压掉一个数量级以上）
+[CHECK] 高频噪声 0.01344 -> 0.004324（确实被压低）PASS
+[CHECK] 4/4 PASS
+[KV] pass_db=0.0126418
+[KV] atten_db=39.1612
+[KV] snr_gain_db=9.84948
+[KV] f_c=20

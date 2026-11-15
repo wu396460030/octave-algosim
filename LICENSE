@@ -19,13 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Note / 说明:
-This license covers the open demo repository only. The full "MATLAB/Octave
-Simulation & Algorithm Assistant" skill (24 method families, in-house algorithm
-library) is distributed through the WorkBuddy skill marketplace and remains
-proprietary to the author.
-本许可仅覆盖本开源演示仓库。完整版技能（24 方法族、自写算法库）经 WorkBuddy
-技能市场分发，版权归作者所有。

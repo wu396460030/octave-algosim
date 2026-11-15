@@ -1,0 +1,15 @@
+指数衰减拟合：11 个点，模型 y = a*exp(-b*x) + c
+a = 5.00083    b = 99.947    c = 0.0993946
+时间常数 tau = 1/b = 0.0100053（数据跨度 0.05，约 5.00 个 tau）
+R^2 = 0.999993    RMSE = 0.00405581    max|残差| = 0.00807221
+图已导出: fit_expdecay.png (15847 bytes)
+[CHECK] R^2 = 0.999993 >= 0.99 PASS
+[CHECK] b = 99.95 > 0、tau 落在跨度内（5.00 个 tau）、基线 c 在数据范围内 PASS
+[CHECK] max|残差| = 0.008072 <= 3*RMSE = 0.01217 PASS
+[CHECK] 3/3 PASS
+[KV] r2_expdecay=0.999993
+[KV] rmse_expdecay=0.00405581
+[KV] npts_expdecay=11
+[KV] coef_expdecay_1=5.00083
+[KV] coef_expdecay_2=99.947
+[KV] coef_expdecay_3=0.0993946
