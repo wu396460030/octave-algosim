@@ -175,8 +175,8 @@ octave-cli examples/demo_sig_envelope.m --no-gui -q
 ### 装成技能用
 
 ```bash
-git clone https://github.com/wu396460030/octave-algosim-demo.git
-cp -r octave-algosim-demo ~/.workbuddy/skills/octave-algosim-hub
+git clone https://github.com/wu396460030/octave-algosim.git
+cp -r octave-algosim ~/.workbuddy/skills/octave-algosim-hub
 ```
 
 之后对 AI 说「8 个维修任务分配给 4 个班组，用匈牙利算法求总工时最优」，它会读 `SKILL.md` 的路由表，找到 `demo_graph_assign.m` 并让你只填代价矩阵。
