@@ -2,6 +2,8 @@
 
 # MATLAB/Octave Simulation & Algorithm Assistant
 
+**简体中文** | [English](README.en.md)
+
 > 26 个方法族的关键词路由 + 28 个「贴数据即用」示例 + 28 个自写算法实现 + 24 个论文复现脚本。
 > 面向论文级参数、可直接运行、结果可与理论值逐项对照的工程仿真。
 > Keyword-routed method library with 28 drop-in examples, 28 self-written solvers and 24 paper reproductions — every number checkable against theory.
